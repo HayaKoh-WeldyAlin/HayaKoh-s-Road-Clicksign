@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "name": "自転車専用",
+    "author": "HayaKoh"
+  },
+  "sign": {
+    "front": {
+      "base": "hayakoh:signs/static/jp/blue_circle.png",
+      "processors": []
+    },
+    "back": {
+      "base": "hayakoh:signs/tilesets/backs/back.png",
+      "processors": [
+        {
+          "type": "tiler",
+          "cornerSize": 4,
+          "outputWidth": 32,
+          "outputHeight": 16
+        }
+      ]
+    },
+    "elements": [
+      {
+        "type": "symbol",
+        "x": 8,
+        "y": 8,
+        "alignment": "CENTER",
+        "symbol": "hayakoh:signs/symbols/jp/insign/bicycle.png",
+        "texture": {
+          "base": "hayakoh:signs/symbols/jp/insign/bicycle.png",
+          "processors": [
+            {
+              "type": "replaceColor",
+              "to": "background",
+              "from": "#FFFFFF"
+            },
+            {
+              "type": "replaceColor",
+              "to": "foreground",
+              "from": "#000000"
+            },
+            {
+              "type": "flip",
+              "flipX": true,
+              "flipY": false
+            }
+          ]
+        },
+        "scale": 0.6
+      }
+    ],
+    "alignment": "CENTER"
+  }
+}

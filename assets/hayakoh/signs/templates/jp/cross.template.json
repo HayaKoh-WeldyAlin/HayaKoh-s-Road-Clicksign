@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "name": "＋形道路交差点あり",
+    "author": "HayaKoh"
+  },
+  "sign": {
+    "front": {
+      "base": "hayakoh:signs/static/jp/yellow_diamond.png",
+      "processors": []
+    },
+    "back": {
+      "base": "hayakoh:signs/tilesets/backs/back.png",
+      "processors": [
+        {
+          "type": "tiler",
+          "cornerSize": 4,
+          "outputWidth": 32,
+          "outputHeight": 16
+        }
+      ]
+    },
+    "elements": [
+      {
+        "type": "symbol",
+        "x": 8,
+        "y": 8,
+        "alignment": "CENTER",
+        "symbol": "hayakoh:signs/symbols/jp/insign/cross.png",
+        "texture": {
+          "base": "hayakoh:signs/symbols/jp/insign/cross.png",
+          "processors": [
+            {
+              "type": "replaceColor",
+              "to": "foreground",
+              "from": "#000000"
+            }
+          ]
+        },
+        "scale": 0.5
+      }
+    ],
+    "alignment": "CENTER"
+  }
+}
