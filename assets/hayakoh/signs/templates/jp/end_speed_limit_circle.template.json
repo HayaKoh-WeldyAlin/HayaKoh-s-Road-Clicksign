@@ -9,7 +9,7 @@
       "processors": []
     },
     "back": {
-      "base": "hayakoh:signs/tilesets/backs/back.png",
+      "base": "clicksigns:signs/tilesets/backs/back.png",
       "processors": [
         {
           "type": "tiler",
@@ -47,7 +47,7 @@
           "processors": []
         },
         "back": {
-          "base": "hayakoh:signs/tilesets/backs/back.png",
+          "base": "clicksigns:signs/tilesets/backs/back.png",
           "processors": [
             {
               "type": "tiler",
