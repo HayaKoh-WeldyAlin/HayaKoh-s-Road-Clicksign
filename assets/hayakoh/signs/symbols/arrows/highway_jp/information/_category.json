@@ -1,5 +1,7 @@
 {
-  "name": "Arrows (Highway-JP Information)",
+  "name": {
+    "translate": "hayakoh.pack.symbols.arrows.highway_jp.information"
+  },
   "priority": 10,
   "default": {
     "defaultScale": 0.3,

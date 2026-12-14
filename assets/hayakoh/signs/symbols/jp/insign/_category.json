@@ -1,5 +1,7 @@
 {
-  "name": "JP Sign symbols",
+  "name": {
+    "translate": "hayakoh.pack.symbols.jp.insign"
+  },
   "default": {
     "defaultScale": 0.5,
     "texture": {

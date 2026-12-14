@@ -1,3 +1,5 @@
 {
-  "name": "JP Symbols"
+  "name": {
+    "translate": "hayakoh.pack.symbols.jp"
+  }
 }

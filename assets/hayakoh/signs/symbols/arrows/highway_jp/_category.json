@@ -1,5 +1,7 @@
 {
-  "name": "Arrows (Highway-JP)",
+  "name": {
+    "translate": "symbols.arrows.highway_jp"
+  },
   "priority": 10,
   "default": {
     "texture": {

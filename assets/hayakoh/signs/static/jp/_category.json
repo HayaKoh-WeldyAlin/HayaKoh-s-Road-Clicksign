@@ -1,5 +1,7 @@
 {
-  "name": "JP Shapes",
+  "name": {
+    "translate": "hayakoh.pack.static.jp"
+  },
   "colors": {
     "foreground": "white",
     "background": "#0566AE"

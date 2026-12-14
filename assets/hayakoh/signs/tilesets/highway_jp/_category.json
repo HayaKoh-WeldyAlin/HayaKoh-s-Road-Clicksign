@@ -1,5 +1,7 @@
 {
-  "name": "Highway-JP",
+  "name": {
+    "translate": "hayakoh.pack.tilesets.highway_jp"
+  },
   "default": {
     "cornerSize": 3,
     "colors": {

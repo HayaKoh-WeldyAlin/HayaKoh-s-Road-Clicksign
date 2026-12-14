@@ -1,5 +1,7 @@
 {
-  "name": "Street-JP",
+  "name": {
+    "translate": "hayakoh.pack.tilesets.street_jp"
+  },
   "default": {
     "cornerSize": 4,
     "colors": {

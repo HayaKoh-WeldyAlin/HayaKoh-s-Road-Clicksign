@@ -1,5 +1,7 @@
 {
-  "name": "Arrows (Highway-JP Turning restrictions)",
+  "name": {
+    "translate": "hayakoh.pack.symbols.arrows.highway_jp.restriction"
+  },
   "priority": 10,
   "default": {
     "defaultScale": 0.5,
