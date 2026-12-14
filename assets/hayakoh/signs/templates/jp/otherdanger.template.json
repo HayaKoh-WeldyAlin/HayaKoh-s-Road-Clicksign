@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "その他の危険",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.otherdanger"
+    },
     "author": "HayaKoh"
   },
   "sign": {

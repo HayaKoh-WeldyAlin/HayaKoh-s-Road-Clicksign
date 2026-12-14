@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "自動車専用",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.motorvehicles_only"
+    },
     "author": "HayaKoh"
   },
   "sign": {

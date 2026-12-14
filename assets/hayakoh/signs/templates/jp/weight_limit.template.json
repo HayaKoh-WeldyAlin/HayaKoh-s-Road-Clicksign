@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "重量制限",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.weight_limit"
+    },
     "author": "HayaKoh"
   },
   "sign": {

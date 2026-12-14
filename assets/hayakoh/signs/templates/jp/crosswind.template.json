@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "横風注意",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.crosswind"
+    },
     "author": "HayaKoh"
   },
   "sign": {

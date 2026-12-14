@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "都道府県道番号",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.prefectural_highway_shield"
+    },
     "author": "HayaKoh"
   },
   "sign": {

@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "停車可",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.stopping_permitted"
+    },
     "author": "HayaKoh"
   },
   "sign": {

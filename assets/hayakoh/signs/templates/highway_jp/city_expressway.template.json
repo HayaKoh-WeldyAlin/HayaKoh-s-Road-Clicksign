@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "地点案内標識（高速道路）",
+    "name": {
+      "translate": "hayakoh.pack.templates.highway_jp.city_expressway"
+    },
     "author": "HayaKoh"
   },
   "sign": {

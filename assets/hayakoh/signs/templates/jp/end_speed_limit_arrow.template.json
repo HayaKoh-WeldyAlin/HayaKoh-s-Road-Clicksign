@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "制限速度終了",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.end_speed_limit"
+    },
     "author": "HayaKoh"
   },
   "sign": {

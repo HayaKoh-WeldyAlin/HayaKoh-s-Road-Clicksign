@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "高齢運転者等標章自動車駐車可",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.stopping_permitted_badge"
+    },
     "author": "HayaKoh"
   },
   "sign": {

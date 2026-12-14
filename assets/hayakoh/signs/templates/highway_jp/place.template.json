@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "地点案内標識（著名地点/主要地点）",
+    "name": {
+      "translate": "hayakoh.pack.templates.highway_jp.place"
+    },
     "author": "HayaKoh"
   },
   "sign": {

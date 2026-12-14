@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "歩行者等通行止め",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.no_pedestrians"
+    },
     "author": "HayaKoh"
   },
   "sign": {

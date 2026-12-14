@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "広域災害応急対策車両専用",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.disaster_management"
+    },
     "author": "HayaKoh"
   },
   "sign": {

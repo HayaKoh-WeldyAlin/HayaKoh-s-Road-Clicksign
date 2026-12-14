@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "方面及び方向案内標識 ―堀川五条",
+    "name": {
+      "translate": "hayakoh.pack.templates.highway_jp.intersection_horikawa5"
+    },
     "author": "HayaKoh"
   },
   "sign": {

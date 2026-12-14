@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "二段階右折",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.twostage_right"
+    },
     "author": "HayaKoh"
   },
   "sign": {

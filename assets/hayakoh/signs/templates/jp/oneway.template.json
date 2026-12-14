@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "一方通行",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.oneway"
+    },
     "author": "HayaKoh"
   },
   "sign": {

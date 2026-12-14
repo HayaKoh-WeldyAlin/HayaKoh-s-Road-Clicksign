@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "自転車専用",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.bicycles_only"
+    },
     "author": "HayaKoh"
   },
   "sign": {

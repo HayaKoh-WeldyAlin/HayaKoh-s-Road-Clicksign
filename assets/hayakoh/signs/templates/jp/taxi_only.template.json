@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "タクシー専用",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.taxi_only"
+    },
     "author": "HayaKoh"
   },
   "sign": {

@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "国道番号",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.national_highway_shield"
+    },
     "author": "HayaKoh"
   },
   "sign": {

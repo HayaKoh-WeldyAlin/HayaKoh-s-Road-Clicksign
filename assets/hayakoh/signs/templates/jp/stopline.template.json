@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "停止線",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.stopline"
+    },
     "author": "HayaKoh"
   },
   "sign": {

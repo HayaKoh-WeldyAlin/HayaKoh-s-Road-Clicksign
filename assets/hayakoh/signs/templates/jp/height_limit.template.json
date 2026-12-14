@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "高さ制限",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.height_limit"
+    },
     "author": "HayaKoh"
   },
   "sign": {

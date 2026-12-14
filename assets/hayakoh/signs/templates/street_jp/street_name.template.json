@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "道路の通称名",
+    "name": {
+      "translate": "hayakoh.pack.templates.street_jp.street_name"
+    },
     "author": "HayaKoh"
   },
   "sign": {

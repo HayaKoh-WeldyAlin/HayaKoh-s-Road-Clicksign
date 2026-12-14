@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "軽車両・自転車通行止め",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.no_nonmotorizedvehicles"
+    },
     "author": "HayaKoh"
   },
   "sign": {

@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "最低速度",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.minimum_speed_limit"
+    },
     "author": "HayaKoh"
   },
   "sign": {

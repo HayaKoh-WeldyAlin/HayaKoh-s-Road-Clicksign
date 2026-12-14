@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "二段階右折禁止",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.no_twostage_right"
+    },
     "author": "HayaKoh"
   },
   "sign": {

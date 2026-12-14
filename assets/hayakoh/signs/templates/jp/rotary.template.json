@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "ロータリーあり",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.rotary"
+    },
     "author": "HayaKoh"
   },
   "sign": {

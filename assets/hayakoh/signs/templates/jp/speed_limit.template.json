@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "最高速度",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.speed_limit"
+    },
     "author": "HayaKoh"
   },
   "sign": {

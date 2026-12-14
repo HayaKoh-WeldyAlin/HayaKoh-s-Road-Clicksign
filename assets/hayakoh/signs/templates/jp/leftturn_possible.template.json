@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "左折可",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.leftturn_possible"
+    },
     "author": "HayaKoh"
   },
   "sign": {

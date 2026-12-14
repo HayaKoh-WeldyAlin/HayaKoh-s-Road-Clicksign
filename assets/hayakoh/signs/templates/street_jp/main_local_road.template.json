@@ -1,11 +1,13 @@
 {
   "meta": {
-    "name": "都道府県道",
+    "name": {
+      "translate": "hayakoh.pack.templates.street_jp.main_local_road"
+    },
     "author": "HayaKoh"
   },
   "sign": {
     "front": {
-      "base": "hayakoh:signs/tilesets/street_jp/major_left.png",
+      "base": "hayakoh:signs/tilesets/street_jp/prefectural.png",
       "processors": [
         {
           "type": "tiler",
@@ -45,7 +47,7 @@
         "y": 4,
         "alignment": "CENTER",
         "scale": 1.3333334,
-        "text": "201",
+        "text": "142",
         "style": {
           "color": "white",
           "outlineWidth": 1,

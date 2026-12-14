@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "歩行者等横断禁止",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.no_jaywalking"
+    },
     "author": "HayaKoh"
   },
   "sign": {

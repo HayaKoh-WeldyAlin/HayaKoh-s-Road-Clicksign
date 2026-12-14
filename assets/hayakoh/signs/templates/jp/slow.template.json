@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "徐行",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.slow"
+    },
     "author": "HayaKoh"
   },
   "sign": {

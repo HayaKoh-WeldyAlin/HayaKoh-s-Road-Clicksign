@@ -1,11 +1,13 @@
 {
   "meta": {
-    "name": "主要地方道",
+    "name": {
+      "translate": "hayakoh.pack.templates.street_jp.prefectural_highway"
+    },
     "author": "HayaKoh"
   },
   "sign": {
     "front": {
-      "base": "hayakoh:signs/tilesets/street_jp/prefectural.png",
+      "base": "hayakoh:signs/tilesets/street_jp/major_left.png",
       "processors": [
         {
           "type": "tiler",
@@ -45,7 +47,7 @@
         "y": 4,
         "alignment": "CENTER",
         "scale": 1.3333334,
-        "text": "142",
+        "text": "201",
         "style": {
           "color": "white",
           "outlineWidth": 1,

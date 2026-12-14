@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "動物が飛び出すおそれあり",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.animal"
+    },
     "author": "HayaKoh"
   },
   "sign": {

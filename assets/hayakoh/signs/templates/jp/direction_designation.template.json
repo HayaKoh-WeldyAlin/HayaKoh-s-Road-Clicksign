@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "指定方向外進行禁止",
+    "name": {
+      "translate": "hayakoh.pack.templates.jp.direction_designation"
+    },
     "author": "HayaKoh"
   },
   "sign": {
