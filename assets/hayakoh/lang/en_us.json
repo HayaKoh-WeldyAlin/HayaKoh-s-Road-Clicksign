@@ -7,19 +7,9 @@
 
   "hayakoh.pack.static.jp": "JP Shapes",
 
-  "clicksigns.pack.templates.eu": "EU Signs",
-  "clicksigns.pack.templates.transit": "Transit Signs",
-  "clicksigns.pack.templates.street": "Street Signs",
-  "clicksigns.pack.templates.highway": "Highway Signs",
-
-  "clicksigns.pack.symbols.us": "US Symbols",
-  "clicksigns.pack.symbols.pictograms": "Pictograms",
-  "clicksigns.pack.symbols.cancelMarks": "Cancel Marks",
-  "clicksigns.pack.symbols.arrows.circular": "Flat Arrows",
-  "clicksigns.pack.symbols.arrows.connectors": "Arrow Connectors",
-  "clicksigns.pack.symbols.arrows.highway": "Arrows (Highway)",
-  "clicksigns.pack.symbols.arrows.street": "Arrows (Street)",
-  "clicksigns.pack.symbols.arrows.tiny": "Arrows (Tiny)"
+  "hayakoh.pack.templates.jp": "JP Signs",
+  "hayakoh.pack.templates.highway_jp": "JP Highway Signs",
+  "hayakoh.pack.templates.street_jp": "JP Street Signs",
 
   "hayakoh.pack.symbols.jp": "JP Symbols",
   "hayakoh.pack.symbols.jp.insign": "Symbols (in Sign)",
