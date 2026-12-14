@@ -1,0 +1,20 @@
+{
+  "clicksigns.pack.name": "HayaKoh",
+  "clicksigns.pack.description": "HayaKoh作成の看板パック。",
+
+  "hayakoh.pack.tilesets.highway_jp": "日本の道路",
+  "hayakoh.pack.tilesets.street_jp": "日本の街路",
+
+  "hayakoh.pack.static.jp": "日本の形状",
+
+  "hayakoh.pack.templates.jp": "日本の標識",
+  "hayakoh.pack.templates.highway_jp": "日本の道路の標識",
+  "hayakoh.pack.templates.street_jp": "日本の街路の標識",
+
+  "hayakoh.pack.symbols.jp": "日本の図柄",
+  "hayakoh.pack.symbols.jp.insign": "日本の図柄（標識内）",
+  "clicksigns.pack.symbols.arrows.highway_jp": "矢印（日本の道路）",
+  "clicksigns.pack.symbols.arrows.highway_jp.information": "矢印（日本の案内標識）",
+  "clicksigns.pack.symbols.arrows.highway_jp.restriction": "矢印（日本の規制標識）"
+}
+
