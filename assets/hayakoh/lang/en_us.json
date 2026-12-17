@@ -64,8 +64,9 @@
   "hayakoh.pack.templates.street_jp.street_name": "Street Name",
 
   "hayakoh.pack.symbols.jp": "JP Symbols",
-  "hayakoh.pack.symbols.jp.insign": "Symbols (in Sign)",
+  "hayakoh.pack.symbols.jp.insign": "Symbols (in JP Sign)",
   "hayakoh.pack.symbols.arrows.highway_jp.information": "Arrows (JP Information Sign)",
+  "hayakoh.pack.symbols.arrows.jp": "Arrows (JP Sign)",
   "hayakoh.pack.symbols.arrows.jp.restriction": "Arrows (JP Restriction Sign)",
   "hayakoh.pack.symbols.arrows.jp.auxiliary": "Arrows (JP Supplemental signs)"
 }
