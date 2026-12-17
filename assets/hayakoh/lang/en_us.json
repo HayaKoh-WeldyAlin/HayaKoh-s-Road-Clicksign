@@ -56,6 +56,7 @@
   "hayakoh.pack.templates.highway_jp.city": "Location Guide Sign (Municipalities)",
   "hayakoh.pack.templates.highway_jp.city_expressway": "Location Guide Sign (Expressway)",
   "hayakoh.pack.templates.highway_jp.place": "Location Guide Sign (Famous Place/Major Place)",
+  "hayakoh.pack.templates.highway_jp.place_arrow": "Location Guide Sign (Famous Place)",
 
   "hayakoh.pack.templates.street_jp": "JP Street Signs",
   "hayakoh.pack.templates.street_jp.national_highway": "National Highway Shield",

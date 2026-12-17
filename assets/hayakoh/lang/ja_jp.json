@@ -56,6 +56,7 @@
   "hayakoh.pack.templates.highway_jp.city": "地点案内標識（市町村）",
   "hayakoh.pack.templates.highway_jp.city_expressway": "地点案内標識（高速道路）",
   "hayakoh.pack.templates.highway_jp.place": "地点案内標識（著名地点/主要地点）",
+  "hayakoh.pack.templates.highway_jp.place_arrow": "地点案内標識（著名地点）",
 
   "hayakoh.pack.templates.street_jp": "日本の街路の標識",
   "hayakoh.pack.templates.street_jp.national_highway": "国道番号",
