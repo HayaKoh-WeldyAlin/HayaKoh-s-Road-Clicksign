@@ -1,0 +1,18 @@
+{
+  "name": {
+    "translate": "hayakoh.pack.symbols.arrows.jp"
+  },
+  "priority": 10,
+  "default": {
+    "defaultScale": 0.5,
+    "texture": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "to": "foreground",
+          "from": "#000000"
+        }
+      ]
+    }
+  }
+}
