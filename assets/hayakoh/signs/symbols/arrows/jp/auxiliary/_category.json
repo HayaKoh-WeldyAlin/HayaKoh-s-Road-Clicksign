@@ -1,14 +1,16 @@
 {
   "name": {
-    "translate": "symbols.arrows.highway_jp"
+    "translate": "hayakoh.pack.symbols.arrows.jp.auxiliary"
   },
   "priority": 10,
   "default": {
+    "defaultScale": 0.5,
     "texture": {
       "processors": [
         {
           "type": "replaceColor",
-          "to": "foreground"
+          "to": "foreground",
+          "from": "#000000"
         }
       ]
     }

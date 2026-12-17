@@ -65,8 +65,8 @@
 
   "hayakoh.pack.symbols.jp": "日本の図柄",
   "hayakoh.pack.symbols.jp.insign": "日本の図柄（標識内）",
-  "hayakoh.pack.symbols.arrows.highway_jp": "矢印（日本の道路）",
   "hayakoh.pack.symbols.arrows.highway_jp.information": "矢印（日本の案内標識）",
-  "hayakoh.pack.symbols.arrows.highway_jp.restriction": "矢印（日本の規制標識）"
+  "hayakoh.pack.symbols.arrows.jp.restriction": "矢印（日本の規制標識）",
+  "hayakoh.pack.symbols.arrows.jp.auxiliary": "矢印（日本の補助標識）"
 }
 

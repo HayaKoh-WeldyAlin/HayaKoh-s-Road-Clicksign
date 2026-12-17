@@ -73,9 +73,9 @@
         "x": 8,
         "y": -4,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/jp/insign/red_arrow_end.png",
+        "symbol": "hayakoh:signs/symbols/arrows/jp/auxiliary/red_arrow_end.png",
         "texture": {
-          "base": "hayakoh:signs/symbols/jp/insign/red_arrow_end.png",
+          "base": "hayakoh:signs/symbols/arrows/jp/auxiliary/red_arrow_end.png",
           "processors": [
             {
               "type": "replaceColor",

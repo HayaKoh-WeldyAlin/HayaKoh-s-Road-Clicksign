@@ -27,9 +27,9 @@
         "x": 8,
         "y": 8,
         "alignment": "TOP_CENTER",
-        "symbol": "hayakoh:signs/symbols/arrows/highway_jp/restriction/straight_small.png",
+        "symbol": "hayakoh:signs/symbols/arrows/jp/restriction/straight_small.png",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/highway_jp/restriction/straight_small.png",
+          "base": "hayakoh:signs/symbols/arrows/jp/restriction/straight_small.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -44,9 +44,9 @@
         "x": 8,
         "y": 7,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/arrows/highway_jp/restriction/vertical_thin.png",
+        "symbol": "hayakoh:signs/symbols/arrows/jp/restriction/vertical_thin.png",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/highway_jp/restriction/vertical_thin.png",
+          "base": "hayakoh:signs/symbols/arrows/jp/restriction/vertical_thin.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -61,9 +61,9 @@
         "x": 14,
         "y": 6,
         "alignment": "CENTER_LEFT",
-        "symbol": "hayakoh:signs/symbols/arrows/highway_jp/restriction/curve_right_small.png",
+        "symbol": "hayakoh:signs/symbols/arrows/jp/restriction/curve_right_small.png",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/highway_jp/restriction/curve_right_small.png",
+          "base": "hayakoh:signs/symbols/arrows/jp/restriction/curve_right_small.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -78,9 +78,9 @@
         "x": 2,
         "y": 7,
         "alignment": "CENTER_RIGHT",
-        "symbol": "hayakoh:signs/symbols/arrows/highway_jp/restriction/curve_left_small.png",
+        "symbol": "hayakoh:signs/symbols/arrows/jp/restriction/curve_left_small.png",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/highway_jp/restriction/curve_left_small.png",
+          "base": "hayakoh:signs/symbols/arrows/jp/restriction/curve_left_small.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -95,9 +95,9 @@
         "x": 8,
         "y": 4,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/arrows/highway_jp/restriction/vertical_thin.png",
+        "symbol": "hayakoh:signs/symbols/arrows/jp/restriction/vertical_thin.png",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/highway_jp/restriction/vertical_thin.png",
+          "base": "hayakoh:signs/symbols/arrows/jp/restriction/vertical_thin.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -112,9 +112,9 @@
         "x": 8,
         "y": 9,
         "alignment": "CENTER_LEFT",
-        "symbol": "hayakoh:signs/symbols/arrows/highway_jp/restriction/vertical_thin.png",
+        "symbol": "hayakoh:signs/symbols/arrows/jp/restriction/vertical_thin.png",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/highway_jp/restriction/vertical_thin.png",
+          "base": "hayakoh:signs/symbols/arrows/jp/restriction/vertical_thin.png",
           "processors": [
             {
               "type": "replaceColor",
